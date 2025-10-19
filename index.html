@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Food Merchant Dashboard</title>
+  
+  <style type="text/tailwindcss">
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    @layer base {
+      :root {
+        --background: 240 10% 99%; /* Light Gray */
+        --foreground: 240 10% 3.9%;
+        --surface: 0 0% 100%; /* White */
+        --on-surface: 240 10% 3.9%;
+        --primary: 34 91% 65%; /* Orange */
+        --on-primary: 0 0% 100%; /* White */
+        --secondary: 240 5.9% 10%; /* Dark Gray/Black */
+        --on-secondary: 0 0% 100%; /* White */
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: hsl(var(--background));
+        color: hsl(var(--on-surface));
+      }
+    }
+    
+    @keyframes fade-in-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse-subtle {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.02); }
+    }
+
+    .animate-fade-in-up {
+      animation: fade-in-up 0.6s ease-out forwards;
+      opacity: 0;
+    }
+    .animate-pulse-subtle {
+      animation: pulse-subtle 4s ease-in-out infinite;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            background: 'hsl(var(--background))',
+            foreground: 'hsl(var(--foreground))',
+            surface: 'hsl(var(--surface))',
+            'on-surface': 'hsl(var(--on-surface))',
+            primary: 'hsl(var(--primary))',
+            'on-primary': 'hsl(var(--on-primary))',
+            secondary: 'hsl(var(--secondary))',
+            'on-secondary': 'hsl(var(--on-secondary))',
+          },
+          animation: {
+            'fade-in-up': 'fade-in-up 0.6s ease-out forwards',
+            'pulse-subtle': 'pulse-subtle 4s ease-in-out infinite',
+          },
+          keyframes: {
+            'fade-in-up': {
+              'from': { opacity: '0', transform: 'translateY(20px)' },
+              'to': { opacity: '1', transform: 'translateY(0)' },
+            },
+            'pulse-subtle': {
+                '0%, 100%': { transform: 'scale(1)' },
+                '50%': { transform: 'scale(1.02)' },
+            },
+          },
+        },
+      },
+    }
+  </script>
+  
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.2.0",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "react/jsx-runtime": "https://esm.sh/react@18.2.0/jsx-runtime",
+    "react-router-dom": "https://esm.sh/react-router-dom@6.22.3",
+    "recharts": "https://esm.sh/recharts@2.12.3",
+    "lucide-react": "https://esm.sh/lucide-react@0.363.0",
+    "@google/genai": "https://esm.sh/@google/genai@0.2.1",
+    "firebase/app": "https://esm.sh/firebase@10.12.3/app",
+    "firebase/auth": "https://esm.sh/firebase@10.12.3/auth",
+    "firebase/firestore": "https://esm.sh/firebase@10.12.3/firestore",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.4.0/"
+  }
+}
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

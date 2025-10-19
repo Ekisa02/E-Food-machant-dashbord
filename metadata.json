@@ -1,0 +1,7 @@
+{
+  "name": "E-Food Merchant Dashboard",
+  "description": "A web-based dashboard for restaurant and store owners to manage incoming orders, menus, and view analytics, similar to Glovo. This application features an AI-powered menu description generator using the Gemini API.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
